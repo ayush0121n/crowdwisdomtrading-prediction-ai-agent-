@@ -18,7 +18,7 @@ aiohttp==3.11.11
 apify-client==1.8.1
 
 # RAG & Embeddings
-numpy==1.26.4
+numpy>=2.0.0
 scikit-learn==1.6.1
 
 # Logging & Utils
