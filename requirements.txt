@@ -1,0 +1,30 @@
+# Core
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.10.4
+python-dotenv==1.0.1
+
+# LLM & AI
+openai==1.58.1
+tiktoken==0.8.0
+
+# Data & Storage
+aiosqlite==0.20.0
+
+
+# HTTP & Scraping
+httpx==0.28.1
+aiohttp==3.11.11
+apify-client==1.8.1
+
+# RAG & Embeddings
+numpy==1.26.4
+scikit-learn==1.6.1
+
+# Logging & Utils
+rich==13.9.4
+loguru==0.7.3
+click==8.1.8
+
+# Async
+asyncio-throttle==1.0.2
